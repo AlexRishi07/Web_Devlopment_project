@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Grand Dance Showcase">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c0519"/>
+      <stop offset="50%" stop-color="#be185d"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#bg3)"/>
+  <circle cx="300" cy="175" r="115" fill="#fef3c7" opacity="0.2"/>
+  <circle cx="300" cy="175" r="78" fill="#fde68a" opacity="0.25"/>
+  <!-- Abstract dancer ribbons -->
+  <path d="M110 260 C170 110, 270 110, 300 185 C330 260, 430 260, 490 100" fill="none" stroke="#fde68a" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  <path d="M130 140 C210 250, 290 80, 370 180 C430 255, 480 220, 515 170" fill="none" stroke="#fbcfe8" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <!-- Stars -->
+  <g fill="#fef08a">
+    <circle cx="170" cy="80" r="4"/>
+    <circle cx="420" cy="70" r="5"/>
+    <circle cx="240" cy="245" r="3.5"/>
+    <circle cx="375" cy="240" r="4"/>
+    <circle cx="505" cy="145" r="3.5"/>
+  </g>
+  <rect x="0" y="305" width="600" height="75" fill="#310a1e" opacity="0.9"/>
+  <text x="300" y="348" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">RHYTHM &amp; GROOVE</text>
+</svg>

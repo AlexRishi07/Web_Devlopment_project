@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Student Marks Calculator built with HTML5, CSS3, and JavaScript DOM manipulation.">
+  <title>Student Marks Calculator — Practical 4</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">Unit 4 &bull; JavaScript Fundamentals</p>
+    <h1>Interactive Student Marks Calculator</h1>
+    <p class="subtitle">Enter a student's name and marks out of 100 for five subjects to compute total, percentage, and grade.</p>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Enter Student Details</h2>
+
+      <form id="marks-form" novalidate>
+        <div class="field-group full-width">
+          <label for="student-name">Student Name</label>
+          <input type="text" id="student-name" placeholder="e.g. Rishi Kumar" autocomplete="name">
+        </div>
+
+        <div class="subjects-grid">
+          <div class="field-group">
+            <label for="sub-math">Mathematics (0&ndash;100)</label>
+            <input type="number" id="sub-math" min="0" max="100" step="1" placeholder="Enter marks">
+          </div>
+
+          <div class="field-group">
+            <label for="sub-physics">Physics (0&ndash;100)</label>
+            <input type="number" id="sub-physics" min="0" max="100" step="1" placeholder="Enter marks">
+          </div>
+
+          <div class="field-group">
+            <label for="sub-cs">Computer Science (0&ndash;100)</label>
+            <input type="number" id="sub-cs" min="0" max="100" step="1" placeholder="Enter marks">
+          </div>
+
+          <div class="field-group">
+            <label for="sub-english">English (0&ndash;100)</label>
+            <input type="number" id="sub-english" min="0" max="100" step="1" placeholder="Enter marks">
+          </div>
+
+          <div class="field-group">
+            <label for="sub-web">Web Development (0&ndash;100)</label>
+            <input type="number" id="sub-web" min="0" max="100" step="1" placeholder="Enter marks">
+          </div>
+        </div>
+
+        <p id="error-message" class="error-message" role="alert" hidden></p>
+
+        <div class="button-row">
+          <button type="button" id="calculate-btn" class="btn btn-primary">Calculate</button>
+          <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="result-card" class="card result-card" aria-labelledby="result-heading" hidden>
+      <h2 id="result-heading">Result Summary</h2>
+      <div class="result-grid">
+        <div class="stat-box">
+          <span class="stat-label">Student Name</span>
+          <strong id="out-name" class="stat-value">&mdash;</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Total Marks</span>
+          <strong id="out-total" class="stat-value">&mdash;</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Percentage</span>
+          <strong id="out-percentage" class="stat-value">&mdash;</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Grade</span>
+          <strong id="out-grade" class="stat-value grade-badge">&mdash;</strong>
+        </div>
+      </div>
+      <p id="out-status" class="status-banner">&mdash;</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Web Development Lab &bull; Practical 4 (JavaScript Functions, Validation &amp; DOM Manipulation)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
